@@ -59,6 +59,20 @@ python main.py
 4. Click **Merge to PDF**.
 5. The merged file will be saved in the same directory (or the path you specified).
 
+## macOS Quick Start
+
+```bash
+cd /Users/swoonge/Documents/PDFMerger
+source .venv/bin/activate
+python main.py
+```
+
+When you're done:
+
+```bash
+deactivate
+```
+
 ## Troubleshooting (Linux)
 
 If you encounter an error like `qt.qpa.plugin: Could not load the Qt platform plugin "xcb"`, you may need to install the `libxcb-cursor0` library:
