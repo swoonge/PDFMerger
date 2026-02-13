@@ -1,13 +1,21 @@
 # PDF Merger
 
-A simple and user-friendly desktop application to merge multiple PDF files into one. Built with Python and PyQt6.
+A simple and user-friendly desktop application to merge PDF and image files into one PDF. Built with Python and PyQt6.
 
 ## Features
 
-- **Drag & Drop**: Easily add files by dragging them into the application.
+- **Drag & Drop**: Easily add PDF or image files by dragging them into the application.
 - **Reorder**: Drag items in the list to change the merge order.
+- **Mixed Input Merge**: Merge PDFs and images together in one output PDF.
+- **Image to PDF Page Conversion**: Images are converted to A4 pages with aspect ratio preserved and centered on a white background.
 - **Custom Output Name**: Specify the name of the resulting merged PDF.
 - **Remove/Clear**: Easily remove specific files or clear the entire list.
+- **Input Validation**: Unsupported files are blocked at drop time with a warning dialog.
+
+## Supported Input Formats
+
+- **PDF**: `.pdf`
+- **Images**: `.jpg`, `.jpeg`, `.png`, `.bmp`, `.tif`, `.tiff`, `.webp`
 
 ## Prerequisites
 
@@ -46,9 +54,9 @@ python main.py
 ```
 
 1. Enter a name for the output file in the "Output Filename" field (e.g., `final_doc`).
-2. Drag and drop your PDF files into the list area.
+2. Drag and drop your PDF and/or image files into the list area.
 3. Reorder files if necessary.
-4. Click **Merge PDFs**.
+4. Click **Merge to PDF**.
 5. The merged file will be saved in the same directory (or the path you specified).
 
 ## Troubleshooting (Linux)
